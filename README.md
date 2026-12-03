@@ -1,0 +1,1 @@
+Raporu olusturur ve gunceller.
